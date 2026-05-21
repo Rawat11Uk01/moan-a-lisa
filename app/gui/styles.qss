@@ -1,0 +1,97 @@
+/* Punishment Detector dark theme */
+QMainWindow, QWidget {
+    background-color: #1a1d24;
+    color: #e8eaed;
+    font-family: "Segoe UI", sans-serif;
+    font-size: 10pt;
+}
+
+QGroupBox {
+    border: 1px solid #3d4450;
+    border-radius: 6px;
+    margin-top: 12px;
+    padding-top: 8px;
+    font-weight: bold;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 0 6px;
+    color: #9aa0a6;
+}
+
+QPushButton {
+    background-color: #3d5afe;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 16px;
+    min-height: 28px;
+}
+
+QPushButton:hover {
+    background-color: #536dfe;
+}
+
+QPushButton:pressed {
+    background-color: #304ffe;
+}
+
+QPushButton:disabled {
+    background-color: #3d4450;
+    color: #888;
+}
+
+QPushButton#stopBtn {
+    background-color: #c62828;
+}
+
+QPushButton#stopBtn:hover {
+    background-color: #e53935;
+}
+
+QSlider::groove:horizontal {
+    height: 6px;
+    background: #3d4450;
+    border-radius: 3px;
+}
+
+QSlider::handle:horizontal {
+    width: 16px;
+    margin: -5px 0;
+    background: #3d5afe;
+    border-radius: 8px;
+}
+
+QComboBox, QSpinBox, QListWidget {
+    background-color: #252830;
+    border: 1px solid #3d4450;
+    border-radius: 4px;
+    padding: 4px;
+}
+
+QProgressBar {
+    border: 1px solid #3d4450;
+    border-radius: 4px;
+    text-align: center;
+}
+
+QProgressBar::chunk {
+    background-color: #00c853;
+    border-radius: 3px;
+}
+
+QCheckBox {
+    spacing: 8px;
+}
+
+QListWidget {
+    font-family: Consolas, monospace;
+    font-size: 9pt;
+}
+
+QStatusBar {
+    background: #12141a;
+    color: #9aa0a6;
+}
